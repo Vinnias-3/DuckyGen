@@ -1,0 +1,14 @@
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/bin/Debug/net8.0/DuckyGen
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/bin/Debug/net8.0/DuckyGen.deps.json
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/bin/Debug/net8.0/DuckyGen.runtimeconfig.json
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/bin/Debug/net8.0/DuckyGen.dll
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/bin/Debug/net8.0/DuckyGen.pdb
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.AssemblyInfoInputs.cache
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.AssemblyInfo.cs
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.csproj.CoreCompileInputs.cache
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.dll
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/refint/DuckyGen.dll
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.pdb
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/DuckyGen.genruntimeconfig.cache
+/mnt/storage/app_projects/DuckyPayloadGenerator/DuckyGen/obj/Debug/net8.0/ref/DuckyGen.dll
